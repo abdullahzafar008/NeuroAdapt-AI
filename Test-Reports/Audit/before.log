@@ -1,0 +1,19 @@
+test_aggregate (__main__.Tests.test_aggregate) ... ok
+test_backup (__main__.Tests.test_backup) ... ok
+test_baseline_reset (__main__.Tests.test_baseline_reset) ... ok
+test_cohort (__main__.Tests.test_cohort) ... ok
+test_consent_focus (__main__.Tests.test_consent_focus) ... ok
+test_import (__main__.Tests.test_import) ... ok
+test_lifecycle (__main__.Tests.test_lifecycle) ... ok
+test_no_leakage (__main__.Tests.test_no_leakage) ... ok
+test_readiness (__main__.Tests.test_readiness) ... ok
+test_recovery (__main__.Tests.test_recovery) ... ok
+test_research (__main__.Tests.test_research) ... ok
+test_routes (__main__.Tests.test_routes) ... ok
+test_settings_and_rules (__main__.Tests.test_settings_and_rules) ... ok
+test_tasks (__main__.Tests.test_tasks) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 37.463s
+
+OK

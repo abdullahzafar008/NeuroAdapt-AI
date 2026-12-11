@@ -1,0 +1,25 @@
+# Development and runtime dependencies
+
+- PySide6_Essentials 6.12.1 | LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+- altgraph 0.17.5 | MIT
+- charset-normalizer 3.5.3 | MIT
+- cloudpickle 3.1.3 | BSD-3-Clause
+- joblib 1.6.0 | BSD-3-Clause
+- narwhals 2.31.0 | MIT
+- numpy 2.5.5 | BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+- packaging 26.4 | Apache-2.0 OR BSD-2-Clause
+- pefile 2024.8.26 | MIT
+- pillow 13.0.0 | MIT-CMU
+- pip 26.2.2 | MIT
+- pyinstaller 6.22.3 | GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free progr
+- pyinstaller-hooks-contrib 2026.11 | See distribution license
+- pypdfium2 5.15.2 | BSD-3-Clause, Apache-2.0, dependency licenses
+- pywin32-ctypes 0.2.3 | BSD-3-Clause
+- reportlab 5.1.3 | BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.
+- ruff 0.17.7 | MIT
+- scikit-learn 1.10.0 | BSD-3-Clause
+- scipy 1.18.1 | Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.
+- setuptools 84.2.1 | MIT
+- shiboken6 6.12.1 | LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+- threadpoolctl 3.8.0 | BSD-3-Clause
+- xgboost 3.4.1 | Apache-2.0

@@ -1,0 +1,1 @@
+Open Defence.html in a browser. Use arrows to present. Click Edit text, change the current slide, then Save copy. Put the saved file in this folder so both screenshots resolve. Print to landscape for handouts.

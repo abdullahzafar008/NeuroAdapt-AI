@@ -1,0 +1,35 @@
+test_aggregate (test_app.Tests.test_aggregate) ... ok
+test_backup (test_app.Tests.test_backup) ... ok
+test_baseline_reset (test_app.Tests.test_baseline_reset) ... ok
+test_cohort (test_app.Tests.test_cohort) ... ok
+test_consent_focus (test_app.Tests.test_consent_focus) ... ok
+test_import (test_app.Tests.test_import) ... ok
+test_lifecycle (test_app.Tests.test_lifecycle) ... ok
+test_no_leakage (test_app.Tests.test_no_leakage) ... ok
+test_readiness (test_app.Tests.test_readiness) ... ok
+test_recovery (test_app.Tests.test_recovery) ... ok
+test_research (test_app.Tests.test_research) ... ok
+test_routes (test_app.Tests.test_routes) ... ok
+test_settings_and_rules (test_app.Tests.test_settings_and_rules) ... ok
+test_tasks (test_app.Tests.test_tasks) ... ok
+test_abrupt_restart (test_audit.Audit.test_abrupt_restart) ... ok
+test_controls_and_consent (test_audit.Audit.test_controls_and_consent) ... ok
+test_dataset_and_study (test_audit.Audit.test_dataset_and_study) ... ok
+test_layout_and_lifetime (test_audit.Audit.test_layout_and_lifetime) ... ok
+test_ml_metrics_and_exports (test_audit.Audit.test_ml_metrics_and_exports) ... ok
+test_mocked_windows_and_minimization (test_audit.Audit.test_mocked_windows_and_minimization) ... ok
+test_real_workflow_timer_only (test_audit.Audit.test_real_workflow_timer_only) ... ok
+test_validation (test_audit.Audit.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 54.943s
+
+OK
+Qt widget counts after each 20-route cycle [24, 24, 24, 24]
+SYNTHETIC XGBoost 96 24 0.52222
+SYNTHETIC Calibrated logistic 96 24 0.45752
+SYNTHETIC Forest 96 24 0.65514
+SYNTHETIC Tree 96 24 0.54976
+SYNTHETIC Logistic 96 24 0.57021
+SYNTHETIC Majority 96 24 0.15054
+Schema [1] ['settings', 'sessions', 'sqlite_sequence', 'tasks', 'runs', 'audit']

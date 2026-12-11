@@ -1,0 +1,1 @@
+Native Qt + SQLite reduces the privileged surface to one desktop process. No HTTP, browser, cloud, or telemetry. Use whole sessions to match voluntary end ratings. Persist training snapshots and deterministic recipes instead of loading executable pickle files.

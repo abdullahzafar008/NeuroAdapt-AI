@@ -1,0 +1,1 @@
+Use synthetic fixtures. Run the offscreen tests and inspect stderr and screenshots. Document any change to consent, data format or evaluation. Never include profiles, personal reports, model snapshots or secrets. Review third-party distribution obligations before release.

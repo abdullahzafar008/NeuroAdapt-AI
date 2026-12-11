@@ -1,0 +1,44 @@
+120 ('2025-01-01 00:00:00', 'Writing', 2028, '[116.105, 0.101, 6392.024, 9.766, 0.533]', 4)
+PASS Learning-Material\01_Introduction_to_Python.ipynb
+{'Keys/min': 116.105, 'Backspaces/key': 0.101, 'Travel px/min': 6392.024, 'Clicks/min': 9.766, 'Window changes/min': 0.533} 2
+PASS Learning-Material\02_Understanding_Our_Dataset.ipynb
+0.75
+PASS Learning-Material\03_Data_Cleaning.ipynb
+[45.0, 0.1, 150.0, 5.0, 1.0]
+PASS Learning-Material\04_Feature_Engineering.ipynb
+98.553 26.884999999999998
+PASS Learning-Material\05_Exploratory_Data_Analysis.ipynb
+[2 0 0 2 1 1 1 2 0 2 0 1 1 0 1 2 0 2 2 2 1 1 1 2]
+PASS Learning-Material\06_Logistic_Regression.ipynb
+[2 1 1 2 0 1 0 2 0 2 0 0 2 0 2 2 0 2 2 2 1 0 1 2]
+PASS Learning-Material\07_Decision_Tree.ipynb
+[1 1 0 2 0 1 0 2 0 2 0 0 1 1 2 1 0 1 2 2 1 0 1 2]
+PASS Learning-Material\08_Random_Forest.ipynb
+[2 1 0 0 0 1 0 2 0 2 0 0 1 0 2 2 0 1 2 2 1 0 0 2]
+PASS Learning-Material\09_XGBoost.ipynb
+[26, 41, 53]
+PASS Learning-Material\10_KMeans_Clustering.ipynb
+24
+PASS Learning-Material\11_Isolation_Forest.ipynb
+Majority 0.15053763440860216
+Logistic 0.5702075702075703
+Tree 0.5497584541062802
+Forest 0.6551378446115289
+Calibrated logistic 0.45751633986928103
+XGBoost 0.5222222222222223
+PASS Learning-Material\12_Model_Evaluation.ipynb
+[2 0 0 2 1 1 1 2 0 2 0 1 1 0 1 2 0 2 2 2 1 1 1 2]
+Uncertain • High   |   Low 7.7%   Moderate 45.5%   High 46.8%
+Model scores only. No medical or causal interpretation.
+Change in winning score vs replacing one input with its training median
+Keys/min    +0.144
+Backspaces/key    +0.048
+Travel px/min    -0.001
+Clicks/min    +0.032
+Window changes/min    -0.000
+PASS Learning-Material\13_Explainable_AI.ipynb
+47.27950000000001
+PASS Learning-Material\14_Personalized_Machine_Learning.ipynb
+[0, 1] 24 0.4238095238095238
+[2, 3] 24 0.526984126984127
+PASS Learning-Material\15_Research_Experiments.ipynb
